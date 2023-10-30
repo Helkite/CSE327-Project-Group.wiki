@@ -8,10 +8,15 @@ PHPDocumentor: PHPDocumentor is a comprehensive tool specifically designed for g
 
   Here are some key features of PHPDocumentor:
 •	Supports various PHP documentation standards, including PHPDoc, DocBlocks, and PSR-5.0
+
 •	Generates documentation in different formats, such as HTML, XML, and more.F•	Includes support for namespaces, traits, and interfaces.
+
 •	Provides advanced features like cross-referencing between classes, methods, and properties.
+
 •	Offers customizable templates to style your documentation output.
+
 •	Integrates with popular IDEs, build tools, and continuous integration (CI) systems.
+
 Here's how you can install PHPDocumentor using Composer:
 bashCopy code
 composer require phpdocumentor/phpdocumentor 
